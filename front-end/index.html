@@ -4,11 +4,56 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Pryzen</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
     <link rel="stylesheet" href="css/style.css" />
   </head>
-  <body>
-    <h1>Pryzen</h1>
-    <p>Volg je favoriete producten en zie wanneer de prijs daalt.</p>
-    <a href="login.html">Beginnen</a>
+  <body class="app">
+    <!-- Zijbalk -->
+    <aside class="zijbalk">
+      <a href="index.html" class="logo">
+        <img src="logo.png" alt="Pryzen" />
+      </a>
+
+      <nav class="menu">
+        <a href="index.html" class="menu-link actief">
+          <i class="bi bi-house"></i>
+          Dashboard
+        </a>
+        <a href="#" class="menu-link">
+          <i class="bi bi-box"></i>
+          Producten
+        </a>
+        <a href="#" class="menu-link">
+          <i class="bi bi-gear"></i>
+          Instellingen
+        </a>
+      </nav>
+    </aside>
+
+    <!-- Hoofdinhoud -->
+    <div class="inhoud">
+      <header class="topbalk">
+        <details class="account">
+          <summary aria-label="Account">
+            <i class="bi bi-person"></i>
+          </summary>
+          <div class="account-menu">
+            <a href="login.html">Inloggen</a>
+            <a href="register.html">Registreren</a>
+          </div>
+        </details>
+      </header>
+
+      <main class="pagina">
+        <h1>Welkom bij Pryzen!</h1>
+        <p class="ondertitel">
+          Houd al je favoriete producten bij en ontvang meldingen wanneer de
+          prijs daalt.
+        </p>
+      </main>
+    </div>
   </body>
 </html>

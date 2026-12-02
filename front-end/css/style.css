@@ -1,0 +1,189 @@
+:root {
+  --blauw: #2563eb;
+  --blauw-donker: #1d4ed8;
+  --paars: #6d4aff;
+  --paars-licht: #ede9fe;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: #1f2937;
+  background-color: #f6f7fd;
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+}
+
+a {
+  color: var(--blauw);
+}
+
+/* ===== LOGIN + REGISTER ===== */
+.pagina-auth {
+  justify-content: center;
+  align-items: center;
+}
+
+.kaart {
+  background-color: white;
+  padding: 2.5rem;
+  width: 100%;
+  max-width: 480px;
+  margin: 1rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
+}
+
+.kaart h1,
+.kaart p {
+  text-align: center;
+}
+
+.kaart h1 {
+  color: var(--blauw);
+  margin-top: 0;
+}
+
+.auth-logo img {
+  display: block;
+  margin: 0 auto 1.5rem;
+  max-width: 220px;
+  max-height: 90px;
+}
+
+label {
+  display: block;
+  margin: 1rem 0 0.25rem;
+  font-weight: bold;
+}
+
+input {
+  width: 100%;
+  padding: 0.7rem;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+button {
+  width: 100%;
+  margin-top: 1.5rem;
+  padding: 0.8rem;
+  background-color: var(--blauw);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: var(--blauw-donker);
+}
+
+/* ===== DASHBOARD ===== */
+.zijbalk {
+  width: 260px;
+  flex-shrink: 0;
+  background-color: white;
+  border-right: 1px solid #e5e7eb;
+  padding: 1.5rem 1rem;
+}
+
+.logo img {
+  display: block;
+  max-width: 100%;
+  max-height: 60px;
+  margin: 0 auto 2rem;
+}
+
+.menu-link {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  padding: 0.8rem 1rem;
+  border-radius: 12px;
+  color: #1f2937;
+  text-decoration: none;
+}
+
+.menu-link i {
+  font-size: 1.3rem;
+}
+
+.menu-link:hover {
+  background-color: #f3f4f6;
+}
+
+.menu-link.actief {
+  background-color: var(--paars-licht);
+  color: var(--paars);
+}
+
+.inhoud {
+  flex: 1;
+  padding: 1.25rem 2rem;
+}
+
+.inhoud h1 {
+  margin: 1rem 0 0.5rem;
+  font-size: 2.2rem;
+}
+
+.ondertitel {
+  margin: 0;
+  color: #6b7280;
+  font-size: 1.1rem;
+}
+
+/* ===== ICOON COMPTE (en haut à droite) ===== */
+.account {
+  position: relative;
+  width: 46px;
+  margin-left: auto;
+}
+
+.account summary {
+  list-style: none;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background-color: var(--paars);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.account i {
+  font-size: 1.5rem;
+  color: white;
+}
+
+.account-menu {
+  position: absolute;
+  right: 0;
+  top: 56px;
+  min-width: 160px;
+  background-color: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  padding: 0.4rem;
+}
+
+.account-menu a {
+  display: block;
+  padding: 0.6rem 0.8rem;
+  color: #1f2937;
+  text-decoration: none;
+}
+
+.account-menu a:hover {
+  background-color: var(--paars-licht);
+  color: var(--paars);
+}
